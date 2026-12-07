@@ -19,9 +19,9 @@ Outward-rounded decimal displays (not inputs to any comparison):
 |---|---:|---|
 | Previous `v245` | 10 | $1.408695279085 < J(P_{245}) < 1.408695282631$ |
 | Previous `v247` | 10 | $1.408354586822 < J(P_{247}) < 1.408354586829$ |
-| New `v401` | 11 | $1.403509734664 < J(P_{401}) < 1.403510030642$ |
+| New `v401` | 11 | $1.403509734663 < J(P_{401}) < 1.403510030643$ |
 
-The certified drop below `v247` exceeds **$0.0048445$** (more than $14\times$ larger than the `v245` to `v247` improvement). Consequently any universal Big Peg lower-bound constant $c$ must satisfy $c < 1.403510030642$.
+The certified drop below `v247` exceeds **$0.0048445$** (more than $14\times$ larger than the `v245` to `v247` improvement). Consequently any universal Big Peg lower-bound constant $c$ must satisfy $c < 1.403510030643$.
 
 ## Exact rational coordinates
 
