@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1060" height="560" viewBox="0 0 1060 560" role="img" aria-labelledby="title desc">
+  <title id="title">Two examples of the height test in Theorem 406.1</title>
+  <desc id="desc">Both examples have an open unit square at the bottom. On the left a narrow band prevents a large square from having its lowest corner at height c. On the right a square at height c uses the full band width, with its upper corners on opposite walls.</desc>
+  <defs>
+    <style>
+      text { font-family: 'DejaVu Sans', sans-serif; font-size: 17px; fill: #193443 }
+      .heading { font-size: 22px; font-weight: bold }
+      .sub { font-size: 16px; fill: #465d69 }
+      .region { fill: #e2eaf1; stroke: #193443; stroke-width: 3; stroke-linejoin: round }
+      .square { fill: #027e76; fill-opacity: .065; stroke: #027e76; stroke-width: 3; stroke-linejoin: round }
+      .mark { fill: #027e76; stroke: white; stroke-width: 1.6 }
+      .guide { stroke: #657986; stroke-width: 1.4; stroke-dasharray: 5 5 }
+      .math { font-family: 'DejaVu Serif', serif; font-size: 18px; font-style: italic }
+      .point { font-weight: bold; fill: #006961 }
+    </style>
+    <g id="scale">
+      <rect x="0" y="300" width="200" height="200" fill="#fff"/>
+      <rect x="-31" y="210" width="268" height="20" fill="#fdcc75" opacity=".6"/>
+      <path d="M-42 430 H236 M-42 300 H236 M-42 210 H236 M-42 230 H236" class="guide"/>
+      <g text-anchor="end">
+        <text x="-50" y="436" class="math">c</text>
+        <text x="-50" y="306" class="math">w</text>
+        <text x="-50" y="236" class="math">w + c</text>
+        <text x="-50" y="204" class="math">w + c + l</text>
+        <text x="-50" y="506">0</text>
+      </g>
+      <path d="M0 519 v10 M0 524 H200 M200 519 v10" stroke="#193443" fill="none"/>
+      <text x="100" y="546" text-anchor="middle" class="math">w = 1</text>
+    </g>
+    <circle id="corner" r="5.6" class="mark"/>
+  </defs>
+  <rect width="1060" height="560" fill="#fff"/>
+  <path d="M530 25 V535" stroke="#d5dfe5"/>
+  <g transform="translate(160,0)">
+    <text x="-122" y="39" class="heading">A narrow band blocks escape</text>
+    <text x="-122" y="68" class="sub">The curve can widen above the band.</text>
+    <path id="neck" class="region" d="M0 500 H200 V300 H150 V180 H200 V130 H-20 V180 H50 V300 H0 Z"/>
+    <use xlink:href="#scale"/>
+    <path fill="none" stroke="#193443" stroke-width="3" d="M0 500 H200 V300 H150 V180 M50 180 V300 H0 V500" style="stroke-linejoin:round"/>
+    <path d="M50 220 H150 M50 214 V226 M150 214 V226" fill="none" stroke="#8c4c00" stroke-width="2"/>
+    <text x="100" y="260" text-anchor="middle">½</text>
+    <path d="M170 500 L200 330 L30 300 L0 470 Z" class="square"/>
+    <use xlink:href="#corner" x="170" y="500"/><use xlink:href="#corner" x="200" y="330"/>
+    <use xlink:href="#corner" x="30" y="300"/><use xlink:href="#corner" x="0" y="470"/>
+    <text x="100" y="397" text-anchor="middle" class="point">m = 0</text>
+  </g>
+  <g transform="translate(690,0)">
+    <text x="-122" y="39" class="heading">Equality can give a square</text>
+    <text x="-122" y="68" class="sub">The two high corners use the full width.</text>
+    <path class="region" d="M0 500 H200 V300 H180 V130 H-20 V300 H0 Z"/>
+    <use xlink:href="#scale"/>
+    <path fill="none" stroke="#193443" stroke-width="3" d="M0 500 H200 V300 H180 V180 M-20 180 V300 H0 V500" stroke-linejoin="round"/>
+    <path d="M0 430 L200 410 L180 210 L-20 230 Z" class="square"/>
+    <use xlink:href="#corner" x="0" y="430"/><use xlink:href="#corner" x="200" y="410"/>
+    <use xlink:href="#corner" x="180" y="210"/><use xlink:href="#corner" x="-20" y="230"/>
+    <text x="-23" y="456" class="point">B</text>
+    <text x="213" y="414" class="point">R</text>
+    <text x="193" y="201" class="point">T</text>
+    <text x="-38" y="254" class="point">L</text>
+    <text x="97" y="376" text-anchor="middle" class="point">m = c</text>
+    <path d="M-20 168 H180 M-20 162 V174 M180 162 V174" stroke="#193443" stroke-width="1.5" fill="none"/>
+    <text x="80" y="159" text-anchor="middle" class="math">u = 1</text>
+  </g>
+</svg>

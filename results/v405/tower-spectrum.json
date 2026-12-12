@@ -1,0 +1,292 @@
+{
+  "L_2_7_tubes": [
+    {
+      "error": "0",
+      "area_lower": "9",
+      "upper_bound_millionths": [
+        7666034,
+        7666035
+      ],
+      "ratio_upper_millionths": 851782,
+      "gap_lower_millionths": 1333965,
+      "strict_gap": true
+    },
+    {
+      "error": "1/50",
+      "area_lower": "5401/625",
+      "upper_bound_millionths": [
+        8045494,
+        8045495
+      ],
+      "ratio_upper_millionths": 931020,
+      "gap_lower_millionths": 596105,
+      "strict_gap": true
+    },
+    {
+      "error": "1/32",
+      "area_lower": "2161/256",
+      "upper_bound_millionths": [
+        8261505,
+        8261506
+      ],
+      "ratio_upper_millionths": 978689,
+      "gap_lower_millionths": 179900,
+      "strict_gap": true
+    },
+    {
+      "error": "1/25",
+      "area_lower": "5179/625",
+      "upper_bound_millionths": [
+        8430793,
+        8430794
+      ],
+      "ratio_upper_millionths": 1017426,
+      "gap_lower_millionths": -144394,
+      "strict_gap": false
+    }
+  ],
+  "towers": {
+    "L_2_7": {
+      "vertices": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "0"
+        ],
+        [
+          "2",
+          "2"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1",
+          "7"
+        ],
+        [
+          "0",
+          "7"
+        ]
+      ],
+      "area": "9",
+      "upper_spectral_value_by_v405": "7",
+      "residue_classes": [
+        {
+          "distance": "2",
+          "upper_action": "7",
+          "charts": 9,
+          "segments": 1,
+          "side_squared_range": [
+            "2",
+            "4"
+          ]
+        },
+        {
+          "distance": "1/2",
+          "upper_action": "17/2",
+          "charts": 5,
+          "segments": 1,
+          "side_squared_range": [
+            "1",
+            "1"
+          ]
+        }
+      ]
+    },
+    "offset": {
+      "vertices": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "0"
+        ],
+        [
+          "4",
+          "4"
+        ],
+        [
+          "3",
+          "4"
+        ],
+        [
+          "3",
+          "6"
+        ],
+        [
+          "1",
+          "6"
+        ],
+        [
+          "1",
+          "4"
+        ],
+        [
+          "0",
+          "4"
+        ]
+      ],
+      "area": "20",
+      "upper_spectral_value_by_v405": "12",
+      "residue_classes": [
+        {
+          "distance": "8",
+          "upper_action": "12",
+          "charts": 18,
+          "segments": 2,
+          "side_squared_range": [
+            "10",
+            "16"
+          ]
+        },
+        {
+          "distance": "2",
+          "upper_action": "18",
+          "charts": 16,
+          "segments": 0,
+          "side_squared_range": [
+            "4",
+            "4"
+          ]
+        }
+      ]
+    },
+    "two_tiers": {
+      "vertices": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "0"
+        ],
+        [
+          "4",
+          "4"
+        ],
+        [
+          "3",
+          "4"
+        ],
+        [
+          "3",
+          "12"
+        ],
+        [
+          "1",
+          "12"
+        ],
+        [
+          "1",
+          "9"
+        ],
+        [
+          "0",
+          "9"
+        ]
+      ],
+      "area": "37",
+      "upper_spectral_value_by_v405": "29",
+      "residue_classes": [
+        {
+          "distance": "8",
+          "upper_action": "29",
+          "charts": 9,
+          "segments": 1,
+          "side_squared_range": [
+            "10",
+            "16"
+          ]
+        },
+        {
+          "distance": "9/2",
+          "upper_action": "65/2",
+          "charts": 3,
+          "segments": 1,
+          "side_squared_range": [
+            "9",
+            "9"
+          ]
+        },
+        {
+          "distance": "2",
+          "upper_action": "35",
+          "charts": 5,
+          "segments": 1,
+          "side_squared_range": [
+            "4",
+            "4"
+          ]
+        }
+      ]
+    },
+    "short_first_tier": {
+      "vertices": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "0"
+        ],
+        [
+          "3",
+          "4"
+        ],
+        [
+          "3/2",
+          "4"
+        ],
+        [
+          "3/2",
+          "6"
+        ],
+        [
+          "1",
+          "6"
+        ],
+        [
+          "1",
+          "3"
+        ],
+        [
+          "0",
+          "3"
+        ]
+      ],
+      "area": "12",
+      "upper_spectral_value_by_v405": "15/2",
+      "residue_classes": [
+        {
+          "distance": "9/2",
+          "upper_action": "15/2",
+          "charts": 9,
+          "segments": 1,
+          "side_squared_range": [
+            "5",
+            "9"
+          ]
+        },
+        {
+          "distance": "1/8",
+          "upper_action": "95/8",
+          "charts": 5,
+          "segments": 1,
+          "side_squared_range": [
+            "1/4",
+            "1/4"
+          ]
+        }
+      ]
+    }
+  }
+}
