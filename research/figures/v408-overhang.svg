@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img" aria-labelledby="title desc">
+  <title id="title">An overhanging arc, before and after a lift and shear</title>
+  <desc id="desc">On the left, a cap reaches left of the midpoint of the square base, but its attachment starts to the right of the midpoint. On the right, two short parallel connectors isolate the roof corners from the cap. The shear and lift are exaggerated.</desc>
+  <style>
+    text { font: 17px 'DejaVu Sans',sans-serif; fill:#183449 }
+    .heading { font-size:21px; font-weight:bold }
+    .region { stroke:#193443; stroke-width:2.8; stroke-linejoin:round; fill:#e3edf2 }
+    .sub { fill:#435f71; font-size:16px }
+    .cap { stroke:#006d60; stroke-width:4; stroke-linejoin:round; fill:none }
+    .join { stroke:#b34a08; stroke-width:5; fill:none }
+    .guide { fill:none; stroke:#58738a; stroke-width:1.4; stroke-dasharray:5 4 }
+    .leader { fill:none; stroke:#435f71; stroke-width:1.5 }
+  </style>
+  <rect width="960" height="410" fill="#fff"/>
+  <path d="M465 20V390" stroke="#c8d5dd"/>
+  <text class="heading" x="30" y="33">An overhang beyond the midpoint</text>
+  <text class="heading" x="499" y="33">Lift the arc before shearing</text>
+  <path d="M124 350H252V222L236 110L172 62L220 222H124Z" class="region"/>
+  <path d="M252 222L236 110L172 62L220 222" class="cap"/>
+  <path class="guide" d="M188 55V350M220 222H252"/>
+  <path class="leader" d="M168 62H140L115 80M124 361H252M124 356V366M252 356V366M261 222L283 203H302M220 222V245L281 264H302"/>
+  <circle cx="220" cy="222" r="4.5" fill="#006d60"/><circle cx="252" cy="222" r="4.5" fill="#006d60"/>
+  <text x="27" y="90">(3, 18)</text><text x="308" y="208">(8, 8)</text><text x="308" y="270">(6, 8)</text>
+  <text x="188" y="386" text-anchor="middle">W = 8</text>
+  <text x="273" y="114" class="sub">The cap spans</text><text x="273" y="136" class="sub">5 units.</text>
+  <path d="M551 355H679V227H551Z" class="guide"/>
+  <g transform="matrix(1 0 -0.16 1 614.36 1)">
+    <path d="M0 346H112V218L98 106L42 58L84 218V234H0Z" class="region"/>
+    <path d="M112 218L98 106L42 58L84 218" class="cap"/>
+    <path d="M112 218V234M84 218V234" class="join"/>
+    <path class="guide" d="M84 234H112"/>
+  </g>
+  <path class="leader" d="M691 226L746 186H767M662 226L714 244H767M665 80L748 80H767"/>
+  <text x="773" y="85">Shifted cap</text><text x="773" y="191">Right connector</text><text x="773" y="249">Roof connector</text>
+  <text x="707" y="382" text-anchor="middle" class="sub">Lift and shear exaggerated for clarity</text>
+</svg>
